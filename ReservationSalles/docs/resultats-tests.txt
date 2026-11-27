@@ -1,0 +1,56 @@
+============== TESTS — Réservation de salles ==============
+En écoute sur le port 5000...
+
+--- 1. Authentification et opérations CRUD ---
+  [OK]    Login avec mauvais mot de passe refusé
+  [OK]    Login inconnu refusé
+  [OK]    Requête refusée avant authentification
+  [OK]    Login correct accepté (Bienvenue Mustapha)
+  [OK]    Consultation des salles (6 salles)
+  [OK]    CREATE réservation : Réservation confirmée (n°5).
+  [OK]    READ / recherche retrouve la réservation
+  [OK]    UPDATE réservation : Réservation modifiée.
+  [OK]    Créneau fin < début refusé
+  [OK]    Utilisateur simple ne peut pas ajouter de salle
+  [OK]    ANNULATION réservation
+  [OK]    DELETE réservation
+  [OK]    Login admin
+  [OK]    Admin : ajout salle
+  [OK]    Admin : modification salle
+  [OK]    Admin : suppression salle
+
+--- 2. Connexion de plusieurs clients simultanés ---
+  [OK]    5 clients connectés en même temps au serveur (≥ 3)
+  [OK]    5/5 clients servis correctement en parallèle (20 requêtes chacun)
+
+--- 3. Réservations concurrentes (même salle, créneaux qui se chevauchent) ---
+     mustapha@ensa.ma   14:00-16:00 -> Salle indisponible : déjà réservée sur ce créneau (2026-12-27 14:00-16:00).
+     othman@ensa.ma     15:00-17:00 -> Réservation confirmée (n°6).
+     admin@ensa.ma      14:00-16:00 -> Salle indisponible : déjà réservée sur ce créneau (2026-12-27 14:00-16:00).
+     yassir@ensa.ma     13:30-15:30 -> Salle indisponible : déjà réservée sur ce créneau (2026-12-27 13:30-15:30).
+  [OK]    Un seul client obtient la réservation (1 succès)
+  [OK]    Les autres reçoivent « indisponible » (3 refus)
+  [OK]    En base : 1 seule réservation confirmée sur ce créneau
+
+--- 3b. Garantie au niveau de la base (10 threads, sans verrou Java) ---
+  [OK]    Transaction + SELECT … FOR UPDATE : 1 seul succès sur 10
+     Trigger : (conn=2729) Salle indisponible : chevauchement de creneau
+  [OK]    Trigger SQL bloque un INSERT direct qui chevauche
+
+--- 4. Fichiers : logs.txt, export CSV, sérialisation binaire ---
+  [OK]    logs.txt existe (49 lignes)
+  [OK]    logs.txt contient date | utilisateur | opération | résultat
+  [OK]    logs.txt trace les refus de réservation
+  [OK]    Export CSV : en-tête + 6 lignes
+  [OK]    Sérialisation binaire : 6 réservations relues à l'identique
+
+--- 5. Perte de connexion avec le serveur ---
+  [OK]    Client connecté et authentifié
+     Message affiché au client : Connexion au serveur perdue (localhost:5000). Vérifiez que le serveur est lancé.
+  [OK]    Serveur arrêté → ConnexionPerdueException (pas de crash)
+  [OK]    Détection rapide de la panne (5 ms, aucun gel)
+En écoute sur le port 5000...
+  [OK]    Serveur relancé → reconnexion + ré-authentification automatiques
+
+===========================================================
+RÉSULTAT : 32 test(s) réussi(s), 0 échoué(s)

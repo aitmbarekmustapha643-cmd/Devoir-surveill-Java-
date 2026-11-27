@@ -1,0 +1,60 @@
+2026-11-27 10:54:06 | SERVEUR                | DEMARRAGE                | port 5000
+2026-11-27 10:54:07 | mustapha@ensa.ma       | LOGIN                    | ECHEC
+2026-11-27 10:54:07 | inconnu@ensa.ma        | LOGIN                    | ECHEC
+2026-11-27 10:54:07 | mustapha@ensa.ma       | LOGIN                    | SUCCES (UTILISATEUR)
+2026-11-27 10:54:07 | mustapha@ensa.ma       | AJOUTER_RESERVATION      | SUCCES id=5 salle=3 2026-12-27 09:00-10:00
+2026-11-27 10:54:07 | mustapha@ensa.ma       | MODIFIER_RESERVATION     | SUCCES id=5
+2026-11-27 10:54:07 | mustapha@ensa.ma       | AJOUTER_RESERVATION      | REFUSE : L'heure de fin doit être après l'heure de début.
+2026-11-27 10:54:08 | mustapha@ensa.ma       | AJOUTER_SALLE            | REFUSE (non admin)
+2026-11-27 10:54:08 | mustapha@ensa.ma       | ANNULER_RESERVATION      | SUCCES id=5
+2026-11-27 10:54:08 | mustapha@ensa.ma       | SUPPRIMER_RESERVATION    | SUCCES id=5
+2026-11-27 10:54:08 | admin@ensa.ma          | LOGIN                    | SUCCES (ADMIN)
+2026-11-27 10:54:08 | admin@ensa.ma          | AJOUTER_SALLE            | SUCCES Salle Test JUnit
+2026-11-27 10:54:08 | admin@ensa.ma          | MODIFIER_SALLE           | SUCCES Salle Test JUnit
+2026-11-27 10:54:08 | admin@ensa.ma          | SUPPRIMER_SALLE          | SUCCES id=7
+2026-11-27 10:54:08 | mustapha@ensa.ma       | LOGOUT                   | OK
+2026-11-27 10:54:08 | mustapha@ensa.ma       | DECONNEXION              | Client-1
+2026-11-27 10:54:08 | admin@ensa.ma          | LOGOUT                   | OK
+2026-11-27 10:54:08 | admin@ensa.ma          | DECONNEXION              | Client-2
+2026-11-27 10:54:09 | mustapha@ensa.ma       | LOGIN                    | SUCCES (UTILISATEUR)
+2026-11-27 10:54:09 | mustapha@ensa.ma       | LOGIN                    | SUCCES (UTILISATEUR)
+2026-11-27 10:54:09 | yassir@ensa.ma         | LOGIN                    | SUCCES (UTILISATEUR)
+2026-11-27 10:54:09 | admin@ensa.ma          | LOGIN                    | SUCCES (ADMIN)
+2026-11-27 10:54:09 | othman@ensa.ma         | LOGIN                    | SUCCES (UTILISATEUR)
+2026-11-27 10:54:10 | admin@ensa.ma          | LOGOUT                   | OK
+2026-11-27 10:54:10 | admin@ensa.ma          | DECONNEXION              | Client-3
+2026-11-27 10:54:11 | mustapha@ensa.ma       | LOGOUT                   | OK
+2026-11-27 10:54:11 | mustapha@ensa.ma       | DECONNEXION              | Client-5
+2026-11-27 10:54:11 | othman@ensa.ma         | LOGOUT                   | OK
+2026-11-27 10:54:11 | othman@ensa.ma         | DECONNEXION              | Client-6
+2026-11-27 10:54:11 | yassir@ensa.ma         | LOGOUT                   | OK
+2026-11-27 10:54:11 | yassir@ensa.ma         | DECONNEXION              | Client-4
+2026-11-27 10:54:11 | mustapha@ensa.ma       | LOGOUT                   | OK
+2026-11-27 10:54:11 | mustapha@ensa.ma       | DECONNEXION              | Client-7
+2026-11-27 10:54:11 | mustapha@ensa.ma       | LOGIN                    | SUCCES (UTILISATEUR)
+2026-11-27 10:54:11 | othman@ensa.ma         | LOGIN                    | SUCCES (UTILISATEUR)
+2026-11-27 10:54:11 | yassir@ensa.ma         | LOGIN                    | SUCCES (UTILISATEUR)
+2026-11-27 10:54:11 | admin@ensa.ma          | LOGIN                    | SUCCES (ADMIN)
+2026-11-27 10:54:11 | othman@ensa.ma         | AJOUTER_RESERVATION      | SUCCES id=6 salle=1 2026-12-27 15:00-17:00
+2026-11-27 10:54:11 | admin@ensa.ma          | AJOUTER_RESERVATION      | REFUSE : Salle indisponible : déjà réservée sur ce créneau (2026-12-27 14:00-16:00).
+2026-11-27 10:54:11 | mustapha@ensa.ma       | AJOUTER_RESERVATION      | REFUSE : Salle indisponible : déjà réservée sur ce créneau (2026-12-27 14:00-16:00).
+2026-11-27 10:54:11 | yassir@ensa.ma         | AJOUTER_RESERVATION      | REFUSE : Salle indisponible : déjà réservée sur ce créneau (2026-12-27 13:30-15:30).
+2026-11-27 10:54:11 | mustapha@ensa.ma       | LOGOUT                   | OK
+2026-11-27 10:54:11 | mustapha@ensa.ma       | DECONNEXION              | Client-8
+2026-11-27 10:54:11 | othman@ensa.ma         | LOGOUT                   | OK
+2026-11-27 10:54:11 | othman@ensa.ma         | DECONNEXION              | Client-9
+2026-11-27 10:54:11 | admin@ensa.ma          | LOGOUT                   | OK
+2026-11-27 10:54:11 | admin@ensa.ma          | DECONNEXION              | Client-11
+2026-11-27 10:54:11 | yassir@ensa.ma         | LOGOUT                   | OK
+2026-11-27 10:54:11 | yassir@ensa.ma         | DECONNEXION              | Client-10
+2026-11-27 10:54:11 | admin@ensa.ma          | LOGIN                    | SUCCES (ADMIN)
+2026-11-27 10:54:11 | admin@ensa.ma          | LOGOUT                   | OK
+2026-11-27 10:54:11 | admin@ensa.ma          | DECONNEXION              | Client-12
+2026-11-27 10:54:11 | mustapha@ensa.ma       | LOGIN                    | SUCCES (UTILISATEUR)
+2026-11-27 10:54:11 | SERVEUR                | ARRET                    | port 5000
+2026-11-27 10:54:11 | mustapha@ensa.ma       | DECONNEXION              | Client-13
+2026-11-27 10:54:12 | SERVEUR                | DEMARRAGE                | port 5000
+2026-11-27 10:54:12 | mustapha@ensa.ma       | LOGIN                    | SUCCES (UTILISATEUR)
+2026-11-27 10:54:12 | mustapha@ensa.ma       | LOGOUT                   | OK
+2026-11-27 10:54:12 | mustapha@ensa.ma       | DECONNEXION              | Client-1
+2026-11-27 10:54:12 | SERVEUR                | ARRET                    | port 5000
